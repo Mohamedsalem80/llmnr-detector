@@ -181,7 +181,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-data/
+# data/
 raw/
 npcap-sdk/
 *.tflite
