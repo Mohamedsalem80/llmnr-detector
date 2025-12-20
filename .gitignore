@@ -150,8 +150,8 @@ logs/
 *.pdf
 
 # Data files
-data/
-*.csv
+# data/
+# *.csv
 *.json
 *.npy
 *.npz
