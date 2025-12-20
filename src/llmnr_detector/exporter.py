@@ -101,7 +101,7 @@ def export_to_onnx(model, output_path='model.onnx', opset=12):
 # Approach 3: Extract weights for pure C++ implementation
 # ===========================
 
-def export_weights_to_cpp_header(model, output_path='lstm_weights.h'):
+def export_weights_to_cpp_header(model, output_path='llmnr_lstm_model_weights.h'):
     """
     Export model weights as C++ header file for pure C++ implementation.
     Best for: Maximum control, no dependencies, understanding internals
@@ -368,7 +368,7 @@ public:
 int main() {
     try {
         // Load model
-        LSTMModelInference model("lstm_weights.json");
+        LSTMModelInference model("llmnr_lstm_model_weights.json");
         
         // Example input (1 timestep, 8115 features)
         std::vector<std::vector<float>> input_sequence = {
