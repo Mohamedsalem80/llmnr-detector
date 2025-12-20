@@ -152,7 +152,7 @@ logs/
 # Data files
 data/
 *.csv
-# *.json
+*.json
 *.npy
 *.npz
 
