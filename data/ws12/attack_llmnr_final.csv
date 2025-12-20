@@ -1,0 +1,2242 @@
+_ws.col.Protocol,_ws.col.Info,label
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: DC01\a, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: FILE01\gdfgdgdsfsdfsdffsdf, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\The Emperor, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hello",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hello",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hi",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hi",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\mina",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\mina",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\salem",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\salem",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\cell",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\cell",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\kin",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\kin",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\teminator",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\teminator",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hello",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hello",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hello",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hello",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\well",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\well",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hitler",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hitler",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\when",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\when",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\arch",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\arch",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\set",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\set",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\send",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\send",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\bacvc",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\bacvc",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\ken",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\ken",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sen",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sen",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\mina",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\mina",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hi",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hi",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sender",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sender",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\server",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\server",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\winter",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\winter",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\pleasure",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\pleasure",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\salllleeeeeeeeeeeem",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\salllleeeeeeeeeeeem",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\why",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\why",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\print",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\print",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\app",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\app",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\intact",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\intact",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\db",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\db",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\mail",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\mail",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\state",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\state",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\web",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\web",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sm",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sm",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\nas",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\nas",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\mas",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\mas",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\acth12",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\acth12",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\pay",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\pay",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sql",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sql",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\ws",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\ws",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\pint",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\pint",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hr",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\hr",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\src",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\src",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\test",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\test",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\vpn",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\vpn",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\des",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\des",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\dev",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\dev",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\get",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\get",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\firewaall",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\firewaall",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\vcds",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\vcds",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\proxy",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\proxy",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\gate",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\gate",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\smtp",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\smtp",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\ex",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\ex",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\asd",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\asd",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\cli",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\cli",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\corp",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\corp",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sert",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sert",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\ws",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\ws",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\int",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\int",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\asdasd",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\asdasd",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\min",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\min",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\asdsa",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\asdsa",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sd",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\sd",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\asdasdsa",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\asdasdsa",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\12312",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\12312",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\cxsvsdf",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\adin",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\adin",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\san",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\san",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","GET / HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\csd",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] GET /favicon.ico HTTP/1.1 , NTLMSSP_NEGOTIATE",1
+"HTTP","[TCP ACKed unseen segment] [TCP Previous segment not captured] HTTP/1.1 401 Unauthorized , NTLMSSP_CHALLENGE (text/html)",1
+"HTTP","[TCP ACKed unseen segment] GET /favicon.ico HTTP/1.1 , NTLMSSP_AUTH, User: WIN-LJEK1RB1200\csd",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
+"SMB","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Negotiate Protocol Request",1
+"SMB2","Negotiate Protocol Response",1
+"SMB2","Session Setup Request, NTLMSSP_NEGOTIATE",1
+"SMB2","Session Setup Response, Error: STATUS_MORE_PROCESSING_REQUIRED, NTLMSSP_CHALLENGE",1
+"SMB2","Session Setup Request, NTLMSSP_AUTH, User: WIN-LJEK1RB1200\fake, Unknown NTLMSSP message type",1
+"SMB2","Session Setup Response, Error: STATUS_ACCESS_DENIED",1
