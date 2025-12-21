@@ -14,7 +14,7 @@ import platform
 from pathlib import Path
 
 import pandas as pd
-from flask import Flask, flash, redirect, render_template, request, url_for
+from flask import Flask, flash, redirect, render_template, request, url_for, send_from_directory
 
 from agent import AGENT_FEATURES, create_detector
 from preprocessor_pcap import extract_from_pcap
@@ -164,6 +164,20 @@ def upload_file():
 
     except Exception as e:
         flash(f'Error processing file: {str(e)}')
+        return redirect(url_for('index'))
+
+
+@app.route('/download/<filename>')
+def download_file(filename):
+    """Serve executable files for download."""
+    # Path to the executables (assuming they are in the project root)
+    project_root = Path(app.root_path).parent.parent
+    file_path = project_root / filename
+    
+    if file_path.exists():
+        return send_from_directory(str(file_path.parent), filename, as_attachment=True)
+    else:
+        flash('File not found')
         return redirect(url_for('index'))
 
 
