@@ -246,43 +246,73 @@ The agent creates two log files for detailed analysis:
 
 ## 📁 Project Structure
 
-```
-llmnr-detector/
-├── 📂 src/llmnr_detector/           # Python source code
-│   ├── preprocessor.py              # PCAP to CSV extraction (tshark wrapper)
-│   ├── exporter.py                  # Model export utilities (TFLite, ONNX, C++)
-│   ├── agent.py                     # Rule-based detection agent (Python)
-│   ├── web_app.py                   # Flask web application for CSV upload
-│   ├── 📂 templates/                # HTML templates for web app
-│   │   ├── index.html               # Upload page
-│   │   └── results.html             # Results display page
-│   └── project_final_FF.ipynb       # Training notebook with EDA & model development
-│
-├── 📂 data/                         # Processed CSV datasets
-│   ├── w7/                          # Windows 7 data
-│   ├── w8/                          # Windows 8 data  
-│   ├── w10/                         # Windows 10 data
-│   ├── w11/                         # Windows 11 data
-│   └── ws12/                        # Windows Server 2012 data
-│
-├── 📂 raw/                          # Raw PCAP/PCAPNG capture files
-│   ├── w7/attack_traffic.pcap       # Attack scenarios
-│   ├── w10/salem_clean_packets.pcapng
-│   └── ...
-│
-├── 📂 models/                       # Trained Keras models
-│   └── lstm_llmnr_model_final.keras
-│
-├── 📂 npcap-sdk/                    # Npcap SDK for Windows packet capture
-│
-├── 📄 live_detector.cpp             # C++ AI-powered real-time detector (LSTM)
-├── 📄 live_agent_detector.cpp       # C++ rule-based real-time detector (Agent)
-├── 📄 llmnr_lstm_model_weights.json # Exported model weights for C++
-├── 📄 encoder_vocabulary.json       # One-hot encoder vocabulary
-├── 📄 llmnr_lstm_model.tflite       # TensorFlow Lite model
-├── 📄 llmnr_lstm_model_quantized.tflite  # Quantized TFLite model
-├── 📄 json.hpp                      # nlohmann/json header for C++
-└── 📄 pyproject.toml                # Python project configuration
+```python
+📦 LLMNR_DETECTOR # Root directory of the LLMNR Attack Detector project
+📂 data/ # Directory containing processed CSV datasets organized by Windows version
+│   📂 w10/ # Windows 10 dataset folder
+│   │   └── clean_llmnr_final.csv # Clean LLMNR traffic data extracted from Windows 10 PCAP files
+│   📂 w11/ # Windows 11 dataset folder
+│   │   └── attack_llmnr_final.csv # Attack LLMNR traffic data extracted from Windows 11 PCAP files
+│   📂 w7/ # Windows 7 dataset folder
+│   │   ├── attack_llmnr_final.csv # Attack LLMNR traffic data extracted from Windows 7 PCAP files
+│   │   └── clean_llmnr_final.csv # Clean LLMNR traffic data extracted from Windows 7 PCAP files
+│   📂 w8/ # Windows 8 dataset folder
+│   │   ├── attack_llmnr_final.csv # Attack LLMNR traffic data extracted from Windows 8 PCAP files
+│   │   └── clean_llmnr_final.csv # Clean LLMNR traffic data extracted from Windows 8 PCAP files
+│   📂 ws12/ # Windows Server 2012 dataset folder
+│   │   └── attack_llmnr_final.csv # Attack LLMNR traffic data extracted from Windows Server 2012 PCAP files
+📂 models/ # Directory for storing trained machine learning models
+│   └── lstm_llmnr_model_final.keras # Final trained LSTM Keras model for LLMNR attack detection
+📂 raw/ # Directory containing original raw PCAP files before preprocessing
+│   📂 w10/ # Windows 10 raw PCAP capture files
+│   │   ├── salem_attack_llmnr.pcapng # Attack traffic capture from Windows 10 environment
+│   │   └── salem_clean_packets.pcapng # Clean traffic capture from Windows 10 environment
+│   📂 w11/ # Windows 11 raw PCAP capture files
+│   │   ├── cleanllmnr.pcapng # Clean LLMNR traffic capture
+│   │   ├── LLMNRATTACKWin11.pcapng # Attack traffic capture from Windows 11
+│   │   └── normalwin11.pcapng # Normal network traffic capture from Windows 11
+│   📂 w7/ # Windows 7 raw PCAP capture files
+│   │   ├── attack_traffic.pcap # Attack traffic capture from Windows 7
+│   │   └── normal_traffic.pcap # Normal traffic capture from Windows 7
+│   📂 w8/ # Windows 8 raw PCAP capture files
+│   │   ├── Healthy_packets_3.pcapng # Third set of clean traffic captures
+│   │   ├── Healthy_packets.pcapng # Clean traffic captures from Windows 8
+│   │   └── LLMNR_data.pcapng # Attack traffic data from Windows 8
+│   📂 ws12/ # Windows Server 2012 raw PCAP capture files
+│       ├── attack.pcap # Attack traffic capture from Windows Server 2012
+│       └── normal.pcap # Normal traffic capture from Windows Server 2012
+📂 src/ # Source code directory containing the main application code
+│   📂 llmnr_detector/ # Main Python package for LLMNR detection functionality
+│   │   📂 templates/ # HTML templates for the Flask web application
+│   │   │   ├── index.html # Main page template for file upload and interface
+│   │   │   └── results.html # Results page template for displaying detection results
+│   │   ├── __init__.py # Package initialization file for Python module
+│   │   ├── agent.py # Rule-based agent detection module with expert-defined rules
+│   │   ├── exporter.py # Model export utilities for converting to TFLite, ONNX, and C++ formats
+│   │   ├── preprocessor.py # Data preprocessing module for CSV file handling
+│   │   ├── preprocessor_pcap.py # PCAP file preprocessing module using tshark
+│   │   ├── project_final_FF.ipynb # Jupyter notebook for model training and evaluation
+│   │   └── web_app.py # Flask web application for user interface and file processing
+📂 tests/ # Directory containing unit tests for the project
+│   └── __init__.py # Tests package initialization file
+├── .gitignore # Git ignore file to exclude unnecessary files from version control
+├── encoder_vocabulary.json # Vocabulary mapping for text encoding used in LSTM model preprocessing
+├── LICENSE # Project license file (MIT License)
+├── llmnr_lstm_model_quantized.tflite # Quantized TensorFlow Lite model for efficient edge deployment
+├── llmnr_lstm_model.tflite # Full-precision TensorFlow Lite model for inference
+├── llmnr_lstm_model_weights.json # JSON representation of LSTM model weights and architecture
+├── live_agent_detector # Compiled rule-based agent detector executable (Linux)
+├── live_agent_detector.cpp # C++ source code for the rule-based live packet detector
+├── live_agent_detector.exe # Compiled rule-based agent detector executable (Windows)
+├── live_detector # Compiled AI-powered detector executable (Linux)
+├── live_detector.cpp # C++ source code for the AI-powered live packet detector
+├── live_detector.exe # Compiled AI-powered detector executable (Windows)
+├── llmnr_lstm_model_weights.cpp # C++ source file containing LSTM model weights for zero-dependency deployment
+├── llmnr_lstm_model_weights.h # C++ header file for LSTM model weights
+├── pyproject.toml # Python project configuration file with dependencies and metadata
+├── README.md # This README file with project documentation
+├── _M_tree.py # Python script to generate the project directory tree structure
+└── json.hpp # JSON library header file for C++ (nlohmann/json)
 ```
 
 ---
