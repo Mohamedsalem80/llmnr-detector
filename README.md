@@ -252,6 +252,10 @@ llmnr-detector/
 │   ├── preprocessor.py              # PCAP to CSV extraction (tshark wrapper)
 │   ├── exporter.py                  # Model export utilities (TFLite, ONNX, C++)
 │   ├── agent.py                     # Rule-based detection agent (Python)
+│   ├── web_app.py                   # Flask web application for CSV upload
+│   ├── 📂 templates/                # HTML templates for web app
+│   │   ├── index.html               # Upload page
+│   │   └── results.html             # Results display page
 │   └── project_final_FF.ipynb       # Training notebook with EDA & model development
 │
 ├── 📂 data/                         # Processed CSV datasets
@@ -329,7 +333,36 @@ sudo apt-get install libpcap-dev
 
 # Compile
 g++ -std=c++17 -O3 live_detector.cpp -o llmnr_detector -lpcap -lpthread
+### Web Application Setup
+
+The project includes a Flask web application for easy CSV or PCAP file upload and attack detection.
+
+```bash
+# Install dependencies
+poetry install
+
+# Run the web application
+python src/llmnr_detector/web_app.py
+
+# Or using Poetry
+poetry run python src/llmnr_detector/web_app.py
 ```
+
+The web app will be available at `http://localhost:5000`. Upload your CSV or PCAP file and get instant detection results with a beautiful interface.
+
+**Supported File Types:**
+- **CSV files**: Must contain packet data with required columns (works on all platforms)
+- **PCAP/PCAPNG files**: Automatically processed using tshark (requires Wireshark installation)
+
+**Platform Notes:**
+- **Windows**: Full support with Wireshark installed ✅
+- **Linux/Mac**: Full support for both CSV and PCAP files ✅
+
+**Required Columns** (automatically extracted from PCAP files):
+- `_ws.col.Protocol`, `_ws.col.Info`
+- `ntlmssp`, `ntlmssp.messagetype`, `ntlmssp.negotiateextendedsessionsecurity`
+- `ntlmssp.auth.username`, `ntlmssp.auth.domain`, `ntlmssp.auth.hostname`
+- `ntlmssp.auth.ntresponse`, `smb2.flags.signature`
 
 ---
 
