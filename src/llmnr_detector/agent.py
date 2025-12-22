@@ -92,12 +92,11 @@ def rule_smb2_ntlmssp_auth_no_signature(packet: pd.Series) -> bool:
 
 def rule_ntlmssp_auth_target_user(packet: pd.Series) -> bool:
     """
-    Detect NTLMSSP AUTH with 'target' username.
-    Attack packets consistently use 'target' as the compromised username.
+    Detect NTLMSSP AUTH with username.
     """
     username = str(packet.get('ntlmssp.auth.username', '')).strip()
     msg_type = str(packet.get('ntlmssp.messagetype', '')).strip()
-    return username == 'target' and msg_type == '0x00000003'
+    return username != '' and msg_type == '0x00000003'
 
 
 def rule_ntlmssp_auth_with_ntresponse(packet: pd.Series) -> bool:

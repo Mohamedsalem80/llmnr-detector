@@ -202,7 +202,7 @@ bool rule_smb2_ntlmssp_auth_no_signature(const PacketInfo& packet) {
 
 // Rule 2: NTLMSSP AUTH Target User
 bool rule_ntlmssp_auth_target_user(const PacketInfo& packet) {
-    return (packet.ntlmssp_messagetype == "0x00000003");
+    return (packet.ntlmssp_auth_username != "" && packet.ntlmssp_messagetype == "0x00000003");
 }
 
 // Rule 3: NTLMSSP AUTH with NT Response
@@ -397,7 +397,7 @@ void parse_ntlmssp_data(const u_char* data, size_t len, PacketInfo& result) {
                             }
                             
                             if (candidate.length() >= 3) {
-                                if (username_found.empty() || candidate == "target") {
+                                if (username_found.empty()) {
                                     username_found = candidate;
                                 }
                                 
@@ -414,12 +414,6 @@ void parse_ntlmssp_data(const u_char* data, size_t len, PacketInfo& result) {
                     
                     if (!username_found.empty()) {
                         result.ntlmssp_auth_username = username_found;
-                    } else {
-                        // ASCII fallback
-                        std::string data_str((char*)data, std::min((size_t)500, len));
-                        if (data_str.find("target") != std::string::npos) {
-                            result.ntlmssp_auth_username = "target";
-                        }
                     }
                     
                     result.ntlmssp_auth_domain = domain_found.empty() ? "NULL" : domain_found;
